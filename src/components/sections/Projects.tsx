@@ -3,12 +3,12 @@ export default function Projects() {
     {
       title: "Software Development",
       description: "Custom solutions tailored to meet your business needs effectively.",
-      image: "/software-dev.jpg",
+      image: "/software-dev.jpeg",
     },
     {
       title: "Mobile Apps",
       description: "Engaging mobile applications designed for user-friendly experiences.",
-      image: "/mobile-apps.jpg",
+      image: "/mobile-apps.jpeg",
     },
   ];
 

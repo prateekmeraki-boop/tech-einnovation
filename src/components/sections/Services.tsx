@@ -3,17 +3,17 @@ export default function Services() {
     {
       title: "Cloud Services",
       description: "Reliable cloud solutions tailored to enhance your business operations and efficiency.",
-      image: "/cloud-services.jpg",
+      image: "/cloud-services.jpeg",
     },
     {
       title: "AI & ML",
       description: "Harness the power of AI and machine learning to drive innovation in your projects.",
-      image: "/ai-ml.jpg",
+      image: "/ai-ml.jpeg",
     },
     {
       title: "Industrial Training",
       description: "Expert training programs for individuals and teams to excel in technology and innovation.",
-      image: "/training.jpg",
+      image: "/training.jpeg",
     },
   ];
 
